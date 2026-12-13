@@ -92,7 +92,7 @@ export const portfolioData: PortfolioData = {
   bioSubtitle: "Backend Software Engineer specializing in Java & Distributed Systems",
   aboutText: `I am a backend-focused Software Engineer with a deep passion for building high-throughput server-side applications, microservices architectures, and event-driven systems. Focused primarily on Java, Spring Boot, Kafka, gRPC, C# .NET, and PostgreSQL, I bring hands-on experience in building scalable REST APIs, relational data modeling, and clean, maintainable server architectures.`,
   profileImage: "./profile.png",
-  cvUrl: "./resume.pdf",
+  cvUrl: "./resume.pdf?v=2",
 
   experiences: [
     {
@@ -128,20 +128,20 @@ export const portfolioData: PortfolioData = {
     {
       id: "backend-dev",
       title: "Backend Development",
-      tags: ["Java", "Spring Boot", "Spring Data JPA", "Hibernate", "REST APIs"],
-      description: "Build scalable, robust, and maintainable enterprise backend applications and RESTful APIs with clean object-oriented architecture."
+      tags: ["Java", "Spring Boot", "Spring Data JPA", "Hibernate", "REST APIs", "Lombok"],
+      description: "Build scalable, robust, and maintainable enterprise backend applications and RESTful APIs with clean object-oriented architecture using Java Records, Streams, and Optional."
     },
     {
       id: "microservices",
       title: "Microservices Architecture",
-      tags: ["Spring Boot", "gRPC", "Kafka", "Docker", "Service Communication"],
-      description: "Design and implement modular microservices architectures with low-latency inter-service communication and containerization."
+      tags: ["Spring Cloud", "Eureka", "API Gateway", "gRPC", "Docker"],
+      description: "Design and implement modular microservices architectures with Spring Cloud Gateway routing, Eureka service discovery, gRPC synchronous communication, and containerized deployments."
     },
     {
       id: "api-dev",
       title: "API Development & Security",
-      tags: ["REST", "gRPC", "Spring Security", "JWT", "API Integration"],
-      description: "Design secure, documented, and well-structured APIs with JWT authentication, role-based access control, and payload validation."
+      tags: ["REST", "gRPC", "Spring Security", "JWT", "OpenAPI / Swagger"],
+      description: "Design secure, documented, and well-structured APIs with JWT authentication, role-based access control, payload validation, and OpenAPI/Swagger documentation."
     },
     {
       id: "database-layer",
@@ -152,29 +152,33 @@ export const portfolioData: PortfolioData = {
     {
       id: "event-driven",
       title: "Event-Driven Systems",
-      tags: ["Apache Kafka", "Producers", "Consumers", "Event Architecture"],
-      description: "Build asynchronous, decoupled microservices workflows using Apache Kafka event streams for high-concurrency event processing."
+      tags: ["Apache Kafka", "Protocol Buffers", "Producers", "Consumers", "Event Architecture"],
+      description: "Build asynchronous, decoupled microservices workflows using Apache Kafka event streams with Protocol Buffers message contracts for high-concurrency event processing."
     },
     {
-      id: "api-integration",
-      title: "API & Payload Integration",
-      tags: ["REST APIs", "JSON Payload", "HTTP Protocol", "Postman", "CORS"],
-      description: "Design and implement RESTful API contracts, request/response payload serialization, and seamless HTTP integration for client applications."
+      id: "cloud-infra",
+      title: "Cloud & Infrastructure",
+      tags: ["AWS", "ECS Fargate", "AWS CDK", "RDS", "Docker"],
+      description: "Deploy containerized microservices to AWS using ECS Fargate, RDS for managed databases, MSK for Kafka, and AWS CDK with CloudFormation for infrastructure as code."
     }
   ],
 
   skillCategories: [
     {
       category: "Backend Core",
-      items: ["Java", "Spring Boot", "Spring MVC", "Spring Data JPA", "Hibernate", "Spring Security", "REST APIs", "Microservices", "gRPC", "C#", ".NET"]
+      items: ["Java", "Spring Boot", "Spring MVC", "Spring Cloud", "Spring Data JPA", "Hibernate", "Spring Security", "REST APIs", "Microservices", "gRPC", "Protocol Buffers", "Project Lombok", "C#", ".NET"]
     },
     {
       category: "Messaging & Distributed Systems",
-      items: ["Apache Kafka", "Event-Driven Architecture", "Distributed Systems", "Inter-Service Communication"]
+      items: ["Apache Kafka", "Event-Driven Architecture", "Distributed Systems", "Service Discovery (Eureka)", "API Gateway Routing", "Inter-Service Communication"]
     },
     {
       category: "Databases & Storage",
       items: ["PostgreSQL", "MySQL", "JPA / Hibernate", "Redis"]
+    },
+    {
+      category: "Cloud & Infrastructure",
+      items: ["AWS (ECS Fargate, RDS, MSK)", "AWS CDK", "CloudFormation", "Docker", "VPC & Networking"]
     },
     {
       category: "Web Fundamentals & Templating",
@@ -182,7 +186,7 @@ export const portfolioData: PortfolioData = {
     },
     {
       category: "DevOps & Tools",
-      items: ["Docker", "Git", "Maven", "Linux / WSL", "IntelliJ IDEA", "Postman"]
+      items: ["Docker", "Git", "Maven", "JUnit", "OpenAPI / Swagger", "Linux / WSL", "IntelliJ IDEA", "Postman"]
     }
   ],
 
@@ -193,10 +197,19 @@ export const portfolioData: PortfolioData = {
 
   projects: [
     {
+      id: "healthcare-microservices",
+      title: "Healthcare Microservices Platform",
+      subtitle: "Java • Spring Boot • Microservices • AWS",
+      featured: true,
+      description: "A distributed healthcare platform built with Spring Boot microservices featuring API Gateway, Eureka service discovery, gRPC for synchronous inter-service communication, Apache Kafka for asynchronous event-driven processing, JWT-based authentication, and AWS cloud deployment with ECS Fargate, RDS, and MSK. Includes Patient, Billing, Analytics, and Auth services with PostgreSQL persistence.",
+      techStack: ["Java", "Spring Boot", "gRPC", "Apache Kafka", "Spring Cloud Gateway", "Eureka", "Spring Security", "JWT", "PostgreSQL", "Docker", "AWS CDK", "ECS Fargate", "Protocol Buffers"],
+      githubUrl: "https://github.com/AKSTAR1147/patient-management"
+    },
+    {
       id: "lifenote",
       title: "LifeNote",
       subtitle: "Java • Git-Versioned Personal Note Platform",
-      featured: true,
+      featured: false,
       description: "A secure personal note management platform featuring Git-inspired version control, change tracking, and server-side persistence built with Java and Spring Boot.",
       techStack: ["Java", "Spring Boot", "Git Control", "PostgreSQL", "REST APIs"],
       githubUrl: "https://github.com/AKSTAR1147/lifeNote"

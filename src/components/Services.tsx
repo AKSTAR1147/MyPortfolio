@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Server, Cpu, KeyRound, Database, Workflow, Network } from 'lucide-react';
+import { Server, Cpu, KeyRound, Database, Workflow, Cloud } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
 
 const capabilityIcons: Record<string, React.ReactNode> = {
@@ -9,7 +9,7 @@ const capabilityIcons: Record<string, React.ReactNode> = {
   'api-dev': <KeyRound className="w-7 h-7 text-red-600" />,
   'database-layer': <Database className="w-7 h-7 text-amber-600" />,
   'event-driven': <Workflow className="w-7 h-7 text-red-600" />,
-  'api-integration': <Network className="w-7 h-7 text-amber-600" />,
+  'cloud-infra': <Cloud className="w-7 h-7 text-amber-600" />,
 };
 
 export const Services: React.FC = () => {

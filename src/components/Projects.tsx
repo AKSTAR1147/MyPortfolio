@@ -1,10 +1,11 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { ExternalLink, Cpu, FileText, BookOpen } from 'lucide-react';
+import { ExternalLink, Cpu, FileText, BookOpen, Activity } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
 import { GithubIcon } from './SocialIcons';
 
 const projectIcons: Record<string, React.ReactNode> = {
+  'healthcare-microservices': <Activity className="w-8 h-8 text-red-600" />,
   'lifenote': <FileText className="w-8 h-8 text-red-600" />,
   'personal-finance-manager': <Cpu className="w-8 h-8 text-amber-600" />,
   'blogspot': <BookOpen className="w-8 h-8 text-red-600" />,

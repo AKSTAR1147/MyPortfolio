@@ -59,7 +59,7 @@ export const About: React.FC = () => {
             <div className="pt-4">
               <a
                 href={portfolioData.cvUrl}
-                download
+                download="Anurag_Khonde_Resume.pdf"
                 className="inline-flex items-center gap-2 px-7 py-3 border-2 border-red-600 text-red-600 hover:bg-red-600 hover:text-white font-bold text-sm rounded-xl transition-all duration-300 shadow-xs"
               >
                 <Download size={18} />
